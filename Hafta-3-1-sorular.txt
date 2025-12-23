@@ -1,0 +1,64 @@
+Python Operatörler ve Koşul İfadeleri – Ödev Seti
+1. Temel Operatör Alıştırmaları
+1) Sayı İşlem Görevi
+Kullanıcıdan iki tam sayı alın. Toplama, çıkarma, çarpma, bölme, mod (%) ve üs alma (**) işlemlerini yaptırın.
+
+2) Ortalama Hesaplama
+Kullanıcıdan 3 sınav notu isteyin ve ortalamayı hesaplayın.
+
+3) Tek–Çift Kontrolü
+Kullanıcıdan bir sayı alın. % operatörüyle tek mi çift mi olduğunu belirleyin.
+
+2. Karşılaştırma Operatörleri Görevleri
+4) İki Sayının Karşılaştırması
+Kullanıcıdan iki sayı alın. Büyük mü, küçük mü, eşit mi kontrol edin.
+
+5) Üç Sayının En Büyüğünü Bulma
+Kullanıcıdan üç sayı alın. if-elif-else ile en büyüğünü belirleyin.
+
+6) Sıcaklık Değerlendirme
+0’ın altında → 'Hava donuyor'
+0–15 → 'Soğuk'
+16–25 → 'Ilık'
+26–35 → 'Sıcak'
+35 üzeri → 'Aşırı sıcak'
+
+3. Mantıksal Operatörler (and / or / not)
+7) Giriş Sistemi
+Sabit kullanıcı adı ve şifre belirleyin. Kullanıcı doğru girerse 'Giriş başarılı' yazsın.
+
+8) Üç Şartlı Geçme Sistemi
+Ortalama ≥50, devamsızlık ≤10, proje ≥40 ise geçsin.
+
+9) Yaş Aralığı Kontrolü
+0–6 veya 65+ ise → ücretsiz giriş.
+Diğerleri → ücretli.
+
+4. Koşullu Problem Çözümleri
+10) Not Harf Sistemi
+0–49: FF
+50–59: CC
+60–69: CB
+70–79: BB
+80–89: BA
+90–100: AA
+
+11) Koşullu Hesap Makinesi
+Kullanıcıdan iki sayı ve işlem (+ - * /) alın. İşleme göre doğru sonucu üretin.
+
+12) Ürün İndirim Hesaplama
+İndirim yüzdesi >50 ise “İyi indirim!” yazsın.
+
+5. Mini Projeler
+13) Mutlak Değer Hesaplama
+Negatif sayı → pozitif yapıp yazdırın.
+
+14) Kredi Başvuru Sistemi
+Yaş >18 ve gelir ≥15000 ve kredi notu ≥600 ise onay.
+
+15) BMI Hesaplama
+18.5 altı → zayıf
+18.5–24.9 → normal
+25–29.9 → fazla kilolu
+30+ → obez
+
